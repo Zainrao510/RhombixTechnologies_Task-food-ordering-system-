@@ -1,0 +1,66 @@
+.restaurant-card,
+.food-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.restaurant-card:hover,
+.food-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.restaurant-card img,
+.food-card img {
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.restaurant-card:hover img,
+.food-card:hover img {
+  transform: scale(1.05);
+}
+
+.restaurant-card .card-body,
+.food-card .card-body {
+  padding: 1.5rem;
+}
+
+.restaurant-card .card-title,
+.food-card .card-title {
+  font-weight: 700;
+  color: var(--secondary-color);
+  margin-bottom: 0.5rem;
+}
+
+.restaurant-card .card-text,
+.food-card .card-text {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.restaurant-card .badge {
+  font-size: 0.85rem;
+  padding: 0.4rem 0.8rem;
+}
+
+.food-card .btn {
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .restaurant-card img,
+  .food-card img {
+    height: 150px;
+  }
+
+  .restaurant-card .card-body,
+  .food-card .card-body {
+    padding: 1rem;
+  }
+}
