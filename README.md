@@ -303,28 +303,6 @@ PUT    /api/orders/:id/status
 
 ---
 
-## 📸 Screenshots
-
-Add screenshots here after deployment.
-
-### Home Page
-
-![Home](screenshots/home.png)
-
-### Restaurants
-
-![Restaurants](screenshots/restaurants.png)
-
-### Cart
-
-![Cart](screenshots/cart.png)
-
-### Admin Dashboard
-
-![Dashboard](screenshots/dashboard.png)
-
----
-
 ## 🌟 Future Enhancements
 
 * Online Payment Gateway Integration
@@ -338,7 +316,7 @@ Add screenshots here after deployment.
 
 ## 👨‍💻 Developer
 
-**Khurram Shahzad**
+**Zain UL Hassan**
 
 Software Engineering Student
 
